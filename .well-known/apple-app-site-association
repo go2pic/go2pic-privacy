@@ -1,0 +1,11 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "4J5K88DB8V.com.go2pic.app",
+        "paths": ["/go2pic-privacy/pin/*"]
+      }
+    ]
+  }
+}
